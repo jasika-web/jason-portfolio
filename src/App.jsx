@@ -303,7 +303,7 @@ function App() {
                 ></iframe>
               </div>
               <h1 className="text-xl font-bold my-2 line-clamp-2 min-h-14 flex items-center">IMDE University Sitcom Project - Final Exam</h1>
-              <p className="text-sm opacity-80 mb-4 line-clamp-2">Served as the house band guitarist for an IMDE University Sitcom project.</p>
+              <p className="text-sm opacity-80 mb-4 line-clamp-2">Worked as the house band guitarist for the IMDE University Sitcom production.</p>
             </div>
             <div className="mt-4 text-center">
               <a href="https://www.youtube.com/watch?v=c1zw4ZycyEk" target="_blank" rel="noreferrer" className="bg-sky-800 p-3 rounded-xl block border-zinc-600 hover:bg-sky-700 transition-colors text-sm font-medium">
