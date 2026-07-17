@@ -197,7 +197,7 @@ export const listProyek = [
     id: 8,
     gambar: Proyek8,
     nama: "Creative Fest 2025",
-    desk: "Worked as the FOH and Monitor Engineer specializing in sequencer integration, while also operating as the playback engineer and live guitarist for Zephyr Band",
+    desk: "FOH, Monitor, and Playback Engineer (specializing in sequencer integration) & Guitarist for Zephyr Band.",
     jobdesk: ["FOH & Monitor Engineer", "Playback Engineer", "Live Guitarist"],
     gambarHover: Dokum8,
     dad: "700",
