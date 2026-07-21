@@ -168,7 +168,7 @@ export const listProyek = [
     jobdesk: ["Music Director", "Live Guitarist", "Producer", "Playback Engineer", "Arranger"],
     gambarHover: Dokum5,
     dad: "600",
-    tahun: "2024",
+    tahun: "2025",
     link: "https://www.youtube.com/watch?v=ZuYjD5oJn1c&t=808s&pp=ygUQcG0gdWtyaWRhIHBhc2thaA%3D%3D"
   },
   {
